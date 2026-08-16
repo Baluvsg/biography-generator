@@ -1,0 +1,28 @@
+# Local secrets — never commit your real API key
+app/config.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated output
+*.docx
+!data/**/*.docx
+summarized_document.docx
+biography.docx

@@ -1,0 +1,22 @@
+# Core app (app/) — required to run the Streamlit biography generator.
+# No exact versions were pinned in the original project and none are
+# invented here; install the latest versions unless you hit a
+# compatibility issue.
+streamlit
+python-docx
+langchain-together
+
+# --- Optional: exploration notebooks (exploration/) ---
+# These packages are only needed if you want to re-run the earlier
+# comparative experiments (local LLaMA-2, Mixtral, BERT2BERT, spaCy/TF-IDF/
+# VADER). They are NOT required for the app above and are not installed by
+# default. Uncomment what you need.
+# torch
+# transformers
+# accelerate
+# huggingface_hub
+# langchain
+# spacy
+# scikit-learn
+# gensim
+# vaderSentiment

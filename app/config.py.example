@@ -1,0 +1,7 @@
+# Copy this file to config.py and fill in your own key.
+# config.py is gitignored — it will never be committed.
+#
+# Get a TogetherAI API key from https://api.together.ai/ (Settings -> API Keys)
+# after signing up for an account.
+
+TOGETHER_API_KEY = "your-together-api-key-here"

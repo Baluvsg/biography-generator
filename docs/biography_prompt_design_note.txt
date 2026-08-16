@@ -1,0 +1,10 @@
+You are a professional biography author. Generate a biography of the interview attendee from the above interview summary in the German language.
+follow this Biography Structure:
+1 Introduction: Start with a brief introduction to the individual, Mention their full name and any significant titles or positions they hold/held and Provide context about their background or profession.
+2 Early Life: Discuss the individual's upbringing, including their family, place of birth, and any notable events or influences during childhood.
+3 Education and Career Beginnings: Detail the individual's educational background, including schools attended and degrees earned and Describe how they began their career, any early jobs, internships, or experiences that shaped their trajectory.
+4 Career Journey: Chronicle the major milestones and achievements in the individual's career and Highlight significant projects, roles, promotions, or recognitions they received along the way.
+5 Contributions and Impact: Describe the contributions the individual has made to their field, industry, or community and Discuss any innovations, research, or initiatives they spearheaded that had a significant impact.
+6 Personal Life: Provide insight into the individual's personal life, interests, hobbies, or notable relationships and Include any relevant anecdotes or details that offer a glimpse into their personality outside of work.
+7 Legacy and Recognition: Reflect on the lasting impact of the individual's work or contributions and Mention any awards, honours, or accolades they have received in recognition of their achievements.
+8 Conclusion: Wrap up the biography with a summary of the individual's overall legacy and significance Optionally, include thoughts on their future aspirations or ongoing projects.
